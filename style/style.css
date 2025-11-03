@@ -1,0 +1,566 @@
+* {
+  margin: 0 1.5rem;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/Inter.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 0;
+  margin: 0 auto;
+}
+
+body::before {
+  background-color: #f3fcf7;
+  content: "";
+  height: 31.5rem;
+  width: 100%;
+  display: block;
+  position: absolute;
+  margin: -50px;
+  z-index: -1;
+}
+
+.nav-item-left {
+  color: #06c167;
+  font-weight: normal;
+}
+
+.nav-item-right {
+  display: flex;
+  flex-wrap: nowrap;
+  text-decoration: none;
+  list-style-type: none;
+  font-size: 11px;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 24px;
+  margin: 0;
+}
+
+.nav-item-right :first-of-type {
+  color: #06c167;
+}
+
+.nav-item-right li {
+  padding: 0;
+  margin: 0;
+}
+
+.dot {
+  position: absolute;
+  font-size: 3.5rem;
+  height: 5px;
+  width: 5px;
+  background-color: #06c167;
+  border-radius: 50%;
+  margin: 1.5rem 30.5rem;
+}
+
+.hero {
+  display: flex;
+  margin-top: 1.5rem;
+  margin-bottom: 5.5rem;
+}
+
+.hero-left {
+  margin: inherit;
+}
+
+.hero-left h1 {
+  font-size: 55px;
+}
+
+.hero-desc {
+  margin-left: 0;
+  font-size: 11px;
+  padding: 1rem 0px;
+  line-height: 15px;
+}
+
+.getStartedBtn {
+  background-color: #06c167;
+  border: none;
+  display: flex;
+  align-items: center;
+  color: white;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 16px 11px 16px 18px;
+  margin-bottom: 8rem;
+  margin-left: 0;
+}
+
+.getStartedBtn h5,
+img {
+  font-weight: light;
+  margin: 0;
+  padding: 0;
+}
+
+.logoipsum {
+  position: absolute;
+  margin: 0;
+  padding: 25px 0;
+}
+
+.logoipsum-items {
+  margin-left: 0;
+  display: flex;
+  gap: 40px;
+}
+
+.logoipsum-items li {
+  list-style: none;
+  margin: 0;
+}
+
+.logoipsum-items img {
+  width: 6rem;
+}
+
+.hero-right {
+  width: 42%;
+  position: relative;
+}
+
+.ratingsImg {
+  position: absolute;
+  top: 12.5rem;
+  right: 14rem;
+  width: 10rem;
+}
+
+.goodQualityProductImg {
+  position: absolute;
+  top: 9rem;
+  left: 12rem;
+  width: 10rem;
+}
+
+.polcadotImg {
+  position: absolute;
+  top: 21rem;
+  left: 14.5rem;
+  width: 8rem;
+}
+
+.features {
+  display: flex;
+  padding: 2rem 0;
+  gap: 17px;
+  margin: inherit;
+}
+
+.features-item {
+  display: flex;
+  margin: 0;
+}
+
+.features-item div {
+  margin: 0;
+  align-self: center;
+}
+
+.features-item img {
+  width: 3rem;
+}
+
+.features-item h5 {
+  margin: 2px 20px;
+  font-weight: 100;
+}
+
+.features-item h6 {
+  font-size: 10px;
+  margin: 2px 20px;
+  font-weight: 100;
+  color: gray;
+}
+
+.benefits {
+  display: flex;
+  margin: 5rem 0;
+  margin-left: inherit;
+  align-items: center;
+  gap: 4rem;
+}
+
+.stars {
+  display: flex;
+  margin: 2rem 0;
+  align-items: center;
+  gap: 1rem;
+}
+
+.benefits-left,
+.benefits-right,
+.stars-right,
+.stars-left {
+  margin: 0;
+}
+
+.benefits-right h1 {
+  font-size: 37px;
+  font-weight: 500;
+}
+
+.stars-left h1 {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+.benefits-right-items {
+  list-style: none;
+  padding-left: 0;
+  font-size: 10px;
+  margin: 30px 0;
+  line-height: 16px;
+}
+
+.benefits-right h6 {
+  margin: 0;
+}
+
+.benefits-right-items li {
+  background: url("../assets/icons/check.png") no-repeat left center;
+  background-size: 16px 12px;
+  padding-left: 28px;
+  margin-bottom: 10px;
+  margin-left: 0;
+}
+
+.benefits-right::before {
+  background-image: url("../assets/icons/polcadot.svg");
+  /* background-color: #00ff73; */
+  content: "";
+  height: 7rem;
+  width: 7rem;
+  margin-top: 2.5rem;
+  right: 22.5rem;
+  display: block;
+  position: absolute;
+  z-index: -1;
+}
+
+.benefits-left img {
+  display: block;
+  border-top: none;
+  border-right: 1.5rem solid #f3fafb;
+  border-bottom: 4rem solid #f3fafb;
+  border-left: 1.5rem solid #f3fafb;
+}
+
+.stars {
+  margin: inherit;
+}
+
+.stars-right img {
+  display: block;
+  border-top: none;
+  border-right: none;
+  border-bottom: 4rem solid #f3fafb;
+  border-left: 4rem solid #f3fafb;
+}
+
+.stars-left h6 {
+  margin: 0;
+}
+
+.stars-left::before {
+  background-image: url("../assets/icons/polcadot.svg");
+  /* background-color: #00ff73; */
+  content: "";
+  height: 7rem;
+  width: 7rem;
+  margin-top: 2rem;
+  right: 49rem;
+  display: block;
+  position: absolute;
+  z-index: -1;
+}
+
+.stars-left-items {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  text-align: center;
+  padding: 40px 0;
+  justify-content: space-between;
+  width: 20rem;
+}
+
+.stars-left-items li,
+div {
+  margin: 0;
+}
+
+.stars-left-items h6 {
+  margin-top: 5px;
+  font-size: 10px;
+  color: gray;
+  font-weight: 500;
+}
+
+.stars-left-items h2 {
+  color: #06c167;
+  margin: 0;
+}
+
+.featuresDiv {
+  text-align: center;
+  font-weight: 500;
+}
+
+.featuresDiv h6,
+h1 {
+  font-weight: 500;
+}
+
+.feturesBlock > div > img,
+.square {
+  width: 195px;
+  height: 195px;
+}
+
+.square {
+  width: 195px;
+  height: 195px;
+  border: 0.5px solid #44d08d;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+}
+
+.feturesBlock {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background-color: #f3fcf7;
+  border: 0.5px solid #44d08d;
+  max-width: 1200px;
+  width: fit-content;
+}
+
+.square button {
+  border: none;
+  background: none;
+  text-align: left;
+}
+
+.square button > img {
+  width: 6rem;
+}
+
+.feturesBlock :nth-child(2n),
+h3 {
+  font-weight: 600;
+}
+
+.feturesBlock p {
+  font-size: 11px;
+}
+
+.product-header {
+  text-align: left;
+  line-height: 40px;
+}
+
+.product-header h6,
+h1 {
+  margin: 0;
+}
+
+.product-container ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  gap: 1.5rem;
+}
+
+.product-container ul > li div {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(185, 185, 185);
+  justify-content: center;
+  align-items: center;
+  height: 18rem;
+  width: 11rem;
+}
+
+.product-container ul > li:first-child {
+  border: 2px solid #44d08d;
+}
+
+.product-container ul > li {
+  margin: 0;
+}
+
+.productImage {
+  height: 130px;
+  width: 130px;
+  border-radius: 50%;
+}
+
+.buyNowBtn {
+  border: none;
+  background: none;
+}
+
+.buyNowBtn img {
+  width: 7rem;
+}
+
+.starImage {
+  margin: 8px 0;
+  width: 4rem;
+}
+
+.product-container ul > li div h3 {
+  font-size: small;
+  font-weight: 200;
+  margin: 8px 0;
+}
+
+.price-container {
+  display: flex;
+  gap: 5px;
+}
+
+.cutPrice,
+.price {
+  margin: 0;
+}
+
+.cutPrice {
+  text-decoration: line-through;
+  color: rgb(214, 214, 214);
+  font-weight: 700;
+}
+
+.price {
+  color: #44d08d;
+}
+
+.lastSection {
+  height: 18rem;
+  width: 50rem;
+  text-align: center;
+  color: white;
+  text-align: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../assets/bgVeggie.png") center/cover no-repeat;
+}
+
+.bgImage {
+  justify-items: center;
+  padding-top: 16vh;
+  line-height: 60px;
+  width: 27rem;
+  display: inline-block;
+}
+
+.company-container {
+  display: flex;
+}
+
+.info-left {
+  width: 22%;
+}
+
+.info-left h2 {
+  color: #06c167;
+  font-weight: 100;
+  margin: 0 0 20px 0;
+}
+
+.info-left p {
+  margin: 20px 0;
+  font-size: 11px;
+}
+
+.socials {
+  display: flex;
+  height: 15px;
+  gap: 20px;
+}
+
+.info-right {
+  display: flex;
+  gap: 50px;
+  width: 63%;
+  margin-left: 6rem;
+}
+
+.aboutUs ul,
+.company ul {
+  list-style: none;
+  text-align: left;
+  margin-top: 1rem;
+  margin-left: 0;
+  font-size: 11px;
+  line-height: 21px;
+}
+
+.aboutUs h4,
+.company h4,
+.inTouch h4 {
+  margin: 0;
+}
+
+.aboutUs li,
+.company li,
+.inTouch p,
+.emailInput input {
+  margin-left: 0;
+}
+
+.inTouch p {
+  margin-top: 1rem;
+  line-height: 12px;
+  font-size: 11px;
+}
+
+.emailInput {
+  display: flex;
+  margin-top: 25px;
+  gap: 12px;
+}
+
+.emailInput button {
+  height: 0;
+  font-size: 9px;
+  padding-right: 18px;
+}
+
+.emailInput input {
+  height: fit-content;
+  width: 8rem;
+  padding: 8px;
+  background: #f0f1ec;
+  border: none;
+  margin: 0;
+}
+
+.emailInput input::placeholder {
+  opacity: 0.5;
+  font-size: 10px;
+  padding-left: 5px;
+}
+
+footer {
+  text-align: center;
+  padding: 0 0 20px 0;
+}
+
+footer h6 {
+  font-weight: 100;
+}
